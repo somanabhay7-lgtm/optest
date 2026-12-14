@@ -1,5 +1,5 @@
 """
-Backtest engine - UI-free (Streamlit ani reusable).
+Backtest engine - UI-free (Streamlit ani reeusable).
 Paper trader (paper_trader.py) sarkhach indicators, formula, structures, expiry,
 SL / Target / Trail, charges.
 """
